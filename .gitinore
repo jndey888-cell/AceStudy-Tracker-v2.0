@@ -1,0 +1,4 @@
+study_logs/
+active_session.json
+__pycache__/
+.env
